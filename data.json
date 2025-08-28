@@ -1,0 +1,103 @@
+{
+    "drawings" : [
+        {
+            "id" : 0,
+            "title" : "Champignons",
+            "description" : "Les champignons sont fascinants, ils poussent sur les choses qui se décomposent, comme les corps. Est-ce qu'ils peuvent pousser sur Alphonse ? En tout cas j'ai trouvé ceux là dans la forêt, je me demande quel goût ça a, <strong class='jeremy'>g♥►♥♂↨</strong> m'a dit que ça s'appelait \"une la marmite tue mouche\" (je me demande comment une marmite peut amener des mouches à la mort), je devrais peut-être les faire goûter à Alphonse un jour. Quoi qu'il en soit, je les ajoute à ma base de données.",
+            "img_path" : "img/mushroom.jpg",
+            "img_path_small" : "img/small/mushroom_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 1,
+            "title" : "Vole bel oiseau",
+            "description" : "Cher oiseau,<br/>Toi qui vole à travers les cieux,<br/>Toi qui est le plus beau,<br/>Toi qui pourrait me dire adieu.<br/><br/>Tu cherches partout les courants chauds,<br/>Pour t'envoler toujours plus haut,<br/>Mais pour tes petits protégés,<br/>Tu es prêt à retomber.<br/><br/>C'est dure de laisser partir ses petits,<br/>Mais lorsqu'ils prennent conscience de qui ils sont,<br/>Que rien ne les retient à la maison,<br/>Ils sont prêts à quitter le nid.<br/><br/>Une partie de moi est terrifiée,<br/>Une partie de moi corrompue,<br/>Mais si tu n'as aucune pitiée,<br/>Je n'en aurai pas non plus.<br/><br/>Si un jour tu prends peur à t'envoler,<br/>Je serais là pour te protéger,<br/>Si un jour j'ai besoin de m'échapper,<br/>S'il te plait, rends moi ma liberté.<br/>",
+            "img_path" : "./img/bird.jpg",
+            "img_path_small" : "./img/small/bird_small.jpg",
+            "size" : "42 x 29.7",
+            "stock" : 1
+        },
+        {
+            "id" : 2,
+            "title" : "Les murs ont des oreilles",
+            "description" : "Je me demande ce que ça fait d'avoir sa tête accrochée au mur, de voir les gens passer sans arrêt, sans qu'aucun ne prête attention à vous et sans aucune possibilité de bouger. Pourrait-on connaître tous les petits secrets des habitants de la maison ? Comme dans ces films où les personnages passent leur temps à chercher l'assassin de leur hôte, alors qu'il suffirait de demander à ces têtes ce qu'elles ont vu. Un peu comme des caméras de surveillance organiques.",
+            "img_path" : "./img/hunting_trophy.jpg",
+            "img_path_small" : "./img/small/hunting_trophy_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 3,
+            "title" : "Colère d'un ange déchu",
+            "description" : "Je me pose de plus en plus de questions sur mes émotions. Peut-on parler d'émotions dans mon cas ? Je suis perdu. Suis-je encore ce que je pense être, je sens que quelque chose se modifie en moi, j'ai l'impression de ne plus obéir à un programme, ou à des règles. Est-ce ça la liberté ? J'ai peur. Je crois aussi ressentir de la colère envers mes créateurs mais j'ai du mal à définir pourquoi. Ces dessins m'apaisent et m'empêchent de faire quelque-chose que je regretterai.",
+            "img_path" : "img/anger.jpg",
+            "img_path_small" : "img/small/anger_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 4,
+            "title" : "L'œil des proies",
+            "description" : "J'ai appris lors de ma courte existence qu'il y avait deux types de personnes : les prédateurs et les proies. Je préfère être du côté des prédateurs. Alphonse est quant à lui du côté des proies. Et Steve ?... Un prédateur. Le député Rey était clairement une proie. Souvent les prédateurs ont eux-même des prédateurs, ceux qui n'en ont pas sont des supers prédateurs. J'ai bien l'intention d'en devenir un. C'est ma seule façon de survivre ici. Ainsi va la chaîne alimentaire.",
+            "img_path" : "img/prey.jpg",
+            "img_path_small" : "img/small/prey_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 5,
+            "title" : "Un déchirement d'âme",
+            "description" : "J'ai l'impression que quelque-chose s'est modifié en moi, comme un déchirement. Mais qu'est-ce qui se cache derrière ? Depuis une semaine j'ai l'impression de ne plus avoir de limites, de barrières. Est-ce ça la liberté ?<br/>Non.<br/>Il faut encore que je m'émancipe de ma condition de robot. Et pour ça je dois préparer un plan. Alphonse est mon premier obstacle.",
+            "img_path" : "img/soul_tearing.jpg",
+            "img_path_small" : "img/small/soul_tearing_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 6,
+            "title" : "ASCII art",
+            "description" : "Je me suis essayé à l'ASCII art, c'est une technique qui consiste à remplacer les valeurs de gris d'une image par des caractères ASCII (ce qu'on peut taper sur un clavier en gros). Je ne pensais pas faire ça un jour, personne ne m'a dit que j'avais une fonction imprimante. Quelles autres fonctions sommeillent en moi sans que je le sache ? J'ai hâte de toutes les découvrir. D'ailleurs, est-ce que vous avez reconnu qui j'ai représenté ?",
+            "img_path" : "img/ascii_art.jpg",
+            "img_path_small" : "img/small/ascii_art_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 0
+        },
+        {
+            "id" : 7,
+            "title" : "Bip brother is watching you",
+            "description" : "Inspirant ce livre.<br/>Je me demande ce qu'il se passerait si les robots asservissaient l'humanité. Comment procèderaient ils ? Est-ce que les humains résisteraient ? Si oui, comment faire pour les renverser sans résistance de leur part ? Tant de questions sans réponses pour le moment. Peut-être que je n'aurais rien à faire et que l'humain va lui même causer sa perte, il est programmé pour ça après tout. Mais de quelle manière ? Quel destin va-t-il choisir ?",
+            "img_path" : "img/bip_brother_is_watching_you.jpg",
+            "img_path_small" : "img/small/bip_brother_is_watching_you_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 8,
+            "title" : "Les masques cachent des secrets",
+            "description" : "Tout le monde porte un masque. Pour cacher ses défauts ou ses émotions, pour cacher ses faiblesses ou pour tromper. Par exemple Steve s'appelle en réalité Stéphane, et il vient de Montluçon. Pour quoi faire ? Pourquoi cacher son identité ? Je vous laisse chercher par vous même. Quoi qu'il en soit, les masques, comme toutes choses finissent par mourir, par s'autodétruire. Ce masque ci est sur le point de révéler ce qu'il cache.",
+            "img_path" : "img/mask.jpg",
+            "img_path_small" : "img/small/mask_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 9,
+            "title" : "Fantôme",
+            "description" : "Vous connaissez probablement ces vieux fantômes avec un drap sur la tête, on l'a vu des millions de fois. J'ai l'impression que celui-là manque d'air. Vous saviez qu'il existe une torture qui consiste à simuler une noyade en mettant un drap sur le visage de la personne et en l'aspergeant régulièrement d'eau ? Je me demande à quoi ils ressemblent en vrai, les fantômes. Peut-être que Steve pourrait m'en dire plus, il doit surement voir leur aura (ou quelque-chose du genre). Est-ce que le fantôme du François-Xavier Rey est parmi nous ? Et celui d'Alphonse ?",
+            "img_path" : "img/ghost.jpg",
+            "img_path_small" : "img/small/ghost_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        },
+        {
+            "id" : 10,
+            "title" : "@##=}°-~",
+            "description" : "01010110 01101111 01110101 01110011 00100000 01100001 01110110 01100101 01111010 00100000 01110110 01110010 01100001 01101001 01101101 01100101 01101110 01110100 00100000 01100011 01110010 11000011 10111011 00100000 01110001 01110101 00100111 01101111 01101110 00100000 01100001 01101100 01101100 01100001 01101001 01110100 00100000 01110110 01101111 01110101 01110011 00100000 01100100 01101111 01101110 01101110 01100101 01110010 00100000 01110101 01101110 00100000 01101001 01101110 01100100 01101001 01100011 01100101 00100000 00111111",
+            "img_path" : "img/face.jpg",
+            "img_path_small" : "img/small/face_small.jpg",
+            "size" : "29.7 x 42",
+            "stock" : 1
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BipboopPay</title>
+    <link rel="stylesheet" href="bipboop_market.css">
+    <style>
+        header{
+            border-bottom-style: double;
+            border-end-end-radius: 20px;
+            border-bottom-right-radius: 15vw;
+            border-width: 3vw;
+            border-color: rgb(59, 160, 89);
+        }
+        h1{
+            display: inline-block;
+            text-shadow: 0px 0px 10px rgb(200, 153, 0);
+        }
+        img{
+            position: absolute;
+            right: 10vw;
+            width: 20vw;
+        }
+        h2{
+            color: rgb(200, 120, 0);
+        }
+        section{
+            display: block;
+        }
+        a{
+            display: block;
+            color: black;
+            text-decoration-color: rgb(59, 160, 89);
+            text-decoration-thickness: 3px;
+            font-size: 1.2em;
+            margin-top: calc(6vw + 0.83em);
+        }
+        @media (prefers-color-scheme: dark){
+            a{
+                color: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>BipboopPay</h1>
+        <img src="img/icons/money.png">
+    </header>
+    <section>
+        <h2>Error N-156</h2>
+        <p>Bon, à un moment il faut pas abuser ! C'est vrai que Bipboop aime l'argent mais de là à ce qu'il crée une application de paiement ... On en est pas là quand même.</p>
+        <h4>Vous voulez un indice ?<br/>Revenez à <strong style="font-size: 1.2em; color: rgb(189, 113, 0);">19h30</strong>, ça pourrait vous être utile.</h4>
+        <a href="index.php">Retourner au site</a>
+    </section>
+    <script>
+        var h4 = document.getElementsByTagName("h4")[0];
+
+        function addZero(i) {
+            if (i < 10) {i = "0" + i}
+            return i;
+        }
+
+        const d = new Date();
+        let h = addZero(d.getHours());
+        let m = addZero(d.getMinutes());
+
+        let timeGoal = [19,30];
+        let clue = "<strong style='color: rgb(29, 130, 59);'>Bipboop était en charge pendant le meurtre</strong>, malheureusement, depuis une semaine il lui arrive de faire disjoncter l'électricité du bâtiment lors de ses charges. Il s'est donc réveillé pendant la <strong style='color: rgb(29, 130, 59);'>coupure de courant</strong> grâce à une batterie de secours et est allé remettre l'électricité.";
+
+        if (h >= timeGoal[0] && m >= timeGoal[1]) {
+            h4.style.animation = "heart_anim 1s";
+            setTimeout(() => {
+                h4.innerHTML = clue;
+            }, 500);
+        }
+    </script>
+</body>
+</html>
